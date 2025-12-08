@@ -6,5 +6,10 @@ const phrases = [
     "узнаю про зарплаты Сан-франциско",
 ];
 
-const randomIndex = Math.floor(Math.random() * (phrases.length));
-console.log(phrases[randomIndex]);
+const GetRandomPhrses = (arr) => {
+    const randomIndex = Math.floor(Math.random() * (arr.length));
+console.log(arr[randomIndex]);
+}
+
+GetRandomPhrses(phrases)
+
